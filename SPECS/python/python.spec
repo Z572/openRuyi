@@ -142,7 +142,8 @@ BuildRequires:  pkgconfig(libffi)
 BuildRequires:  pkgconfig(ncurses)
 BuildRequires:  make
 BuildRequires:  pkgconfig(libmpdec)
-BuildRequires:  pkgconfig(openssl)
+# TODO: switch to openssl4 when upstream 3.14 branch support it.
+BuildRequires:  pkgconfig(openssl3)
 BuildRequires:  pkgconfig
 BuildRequires:  python-rpm-macros
 BuildRequires:  pkgconfig(sqlite3)
