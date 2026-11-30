@@ -388,7 +388,8 @@ BuildRequires:  pkgconfig(babeltrace)
 BuildRequires:  ninja
 BuildRequires:  pkgconfig(ldap)
 BuildRequires:  pkgconfig(numa)
-BuildRequires:  pkgconfig(openssl)
+# Keep sync with python dep
+BuildRequires:  pkgconfig(openssl3)
 BuildRequires:  python3dist(prettytable)
 BuildRequires:  python3dist(pyyaml)
 BuildRequires:  pkgconfig(liblz4)
