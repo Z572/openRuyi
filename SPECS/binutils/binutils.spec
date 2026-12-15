@@ -143,6 +143,7 @@ cd ..
 %find_lang %{name} --all-name --generate-subpackages
 
 %check
+unset SOURCE_DATE_EPOCH
 cd build-dir
 
 # Keep successful builds quiet, but print concise DejaGnu context on failure.
