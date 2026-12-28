@@ -13,13 +13,13 @@
 %bcond openssl 0
 
 Name:           curl
-Version:        8.23.0
+Version:        8.24.0
 Release:        %autorelease
 Summary:        A Tool for Transferring Data from URLs
 License:        curl
 URL:            https://curl.se
 VCS:            git:https://github.com/curl/curl
-#!RemoteAsset:  sha256:8dadd7d2536a314f982ad05a651b713f426bf7d02cc2c76cffb9796f2218e6c5
+#!RemoteAsset:  sha256:fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174
 Source0:        https://curl.se/download/curl-%{version}.tar.xz
 BuildSystem:    autotools
 
